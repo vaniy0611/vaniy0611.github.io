@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certifications & Skills — Vani Yerranagu</title>
+    <meta name="description"
+        content="Certifications and technical skills of Vani Yerranagu — Microsoft Azure DP-300 certified, SQL Server DBA expertise, cloud migrations, HA/DR, and data analytics.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html#about" class="nav-logo">Vani Yerranagu</a>
+            <div class="nav-links-wrapper">
+                <ul class="nav-links">
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#experience">Experience</a></li>
+                    <li><a href="index.html#education">Education</a></li>
+                    <li><a href="index.html#inspiration">Philosophy</a></li>
+                    <li><a href="index.html#testimonials">Reviews</a></li>
+                    <li><a href="index.html#uptime">System Ops</a></li>
+                    <li><a href="index.html#skills-preview">Skills</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+                <button class="nav-btn" id="theme-toggle" aria-label="Toggle light/dark theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="wrapper">
+        <div class="container">
+            <header class="page-header">
+                <h1>Certifications & Skills</h1>
+                <p class="tagline">Professional credentials and technical expertise</p>
+                <a href="index.html" class="back-link"><i class="fas fa-arrow-left"></i> Back to Home</a>
+            </header>
+
+            <main>
+                <!-- Certifications Section -->
+                <section class="section">
+                    <h2>
+                        <span class="section-icon icon-blue"><i class="fas fa-certificate"></i></span>
+                        Professional Certifications
+                    </h2>
+
+                    <div class="cert-card" id="cert-dp300">
+                        <div class="cert-icon azure">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-name">Azure Database Administrator Associate</div>
+                            <div class="cert-issuer">Microsoft · Exam DP-300</div>
+                        </div>
+                        <div class="cert-badge">Verified</div>
+                    </div>
+
+                    <div class="cert-card" id="cert-itil">
+                        <div class="cert-icon general">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-name">ITIL Framework Practitioner</div>
+                            <div class="cert-issuer">Incident & Change Management · ServiceNow</div>
+                        </div>
+                        <div class="cert-badge">Experienced</div>
+                    </div>
+
+                    <div class="cert-card" id="cert-dp100">
+                        <div class="cert-icon azure">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-name">Azure Fundamentals</div>
+                            <div class="cert-issuer">Microsoft · Exam DP-100</div>
+                        </div>
+                        <div class="cert-badge">Verified</div>
+                    </div>
+
+                    <div class="cert-card" id="cert-sql-dba">
+                        <div class="cert-icon sql">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-name">SQL Server Database Administration</div>
+                            <div class="cert-issuer">SQL Server 2012–2019 · Enterprise Level</div>
+                        </div>
+                        <div class="cert-badge">5+ Years</div>
+                    </div>
+                </section>
+
+                <!-- Full Skills Breakdown -->
+                <section class="section">
+                    <h2>
+                        <span class="section-icon icon-purple"><i class="fas fa-layer-group"></i></span>
+                        Complete Skills Breakdown
+                    </h2>
+
+                    <!-- Interactive Skills Radar Chart -->
+                    <div class="chart-card">
+                        <h3 style="margin-bottom: 0.5rem; text-align: center; color: var(--text-white);">Technical
+                            Capabilities Profile</h3>
+                        <p
+                            style="text-align: center; font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                            Interactive overview of proficiency levels across core database administration, cloud
+                            migrations, and business analysis domains.
+                        </p>
+                        <div class="chart-container">
+                            <canvas id="skillsChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="skills-grid">
+
+                        <div class="skill-category blue">
+                            <div class="skill-category-title">
+                                <i class="fas fa-database"></i> SQL Server & Core DBA
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">SQL Server 2012–2019</span>
+                                <span class="skill-tag">T-SQL</span>
+                                <span class="skill-tag">Stored Procedures</span>
+                                <span class="skill-tag">Execution Plans</span>
+                                <span class="skill-tag">Index Usage Analysis</span>
+                                <span class="skill-tag">SQL Server Profiler</span>
+                                <span class="skill-tag">Extended Events</span>
+                                <span class="skill-tag">Wait Stats</span>
+                                <span class="skill-tag">Query Store</span>
+                                <span class="skill-tag">DBCC Commands</span>
+                                <span class="skill-tag">Database Design</span>
+                                <span class="skill-tag">SSMS</span>
+                                <span class="skill-tag">Azure Data Studio</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category green">
+                            <div class="skill-category-title">
+                                <i class="fas fa-shield-alt"></i> High Availability & DR
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Always On AGs (AAG)</span>
+                                <span class="skill-tag">WSFC</span>
+                                <span class="skill-tag">Log Shipping</span>
+                                <span class="skill-tag">Database Mirroring</span>
+                                <span class="skill-tag">Failover/Failback</span>
+                                <span class="skill-tag">RTO/RPO Validation</span>
+                                <span class="skill-tag">DR Testing</span>
+                                <span class="skill-tag">Capacity Planning</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category purple">
+                            <div class="skill-category-title">
+                                <i class="fas fa-cloud"></i> Cloud & Migration
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">DP-300 Certified</span>
+                                <span class="skill-tag">Azure SQL Database</span>
+                                <span class="skill-tag">Azure SQL MI</span>
+                                <span class="skill-tag">Azure Monitor</span>
+                                <span class="skill-tag">BACPAC / DACPAC</span>
+                                <span class="skill-tag">Azure Data Studio</span>
+                                <span class="skill-tag">Azure Cloud Migrations</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category pink">
+                            <div class="skill-category-title">
+                                <i class="fas fa-terminal"></i> Automation & Scripting
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">PowerShell</span>
+                                <span class="skill-tag">T-SQL Scripting</span>
+                                <span class="skill-tag">SQL Server Agent</span>
+                                <span class="skill-tag">Batch Scripts</span>
+                                <span class="skill-tag">Automated Maintenance</span>
+                                <span class="skill-tag">Process Improvements</span>
+                                <span class="skill-tag">Incident Response</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category blue">
+                            <div class="skill-category-title">
+                                <i class="fas fa-lock"></i> Security & Compliance
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Active Directory (AD)</span>
+                                <span class="skill-tag">Database Auditing</span>
+                                <span class="skill-tag">RBAC</span>
+                                <span class="skill-tag">Least-Privilege Access</span>
+                                <span class="skill-tag">TDE</span>
+                                <span class="skill-tag">Security Policies</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category green">
+                            <div class="skill-category-title">
+                                <i class="fas fa-tools"></i> Operations & Analytics
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">ITIL</span>
+                                <span class="skill-tag">ServiceNow</span>
+                                <span class="skill-tag">Change Management</span>
+                                <span class="skill-tag">Root Cause Analysis</span>
+                                <span class="skill-tag">24x7 Production Support</span>
+                                <span class="skill-tag">KPI Reporting</span>
+                                <span class="skill-tag">Looker Studio</span>
+                                <span class="skill-tag">Data Quality</span>
+                                <span class="skill-tag">Performance Tuning</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category pink">
+                            <div class="skill-category-title">
+                                <i class="fas fa-chart-pie"></i> Business Analysis
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Requirements Gathering</span>
+                                <span class="skill-tag">Gap Analysis</span>
+                                <span class="skill-tag">Process Documentation</span>
+                                <span class="skill-tag">Visio</span>
+                                <span class="skill-tag">Lucidchart</span>
+                                <span class="skill-tag">Agile / Scrum</span>
+                                <span class="skill-tag">Use Cases</span>
+                                <span class="skill-tag">Swim Lane Diagrams</span>
+                                <span class="skill-tag">Data Aggregation</span>
+                                <span class="skill-tag">Database Consulting</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <!-- Soft Skills Section -->
+                <section class="section">
+                    <h2>
+                        <span class="section-icon icon-pink"><i class="fas fa-users"></i></span>
+                        Professional Strengths
+                    </h2>
+                    <div class="skills-grid">
+                        <div class="skill-category pink">
+                            <div class="skill-category-title">
+                                <i class="fas fa-star"></i> Soft Skills
+                            </div>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Attention to Detail</span>
+                                <span class="skill-tag">Troubleshooting</span>
+                                <span class="skill-tag">Collaboration</span>
+                                <span class="skill-tag">Mentorship</span>
+                                <span class="skill-tag">Leadership</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Key Highlights -->
+                <section class="section">
+                    <h2>
+                        <span class="section-icon icon-green"><i class="fas fa-trophy"></i></span>
+                        Career Highlights
+                    </h2>
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <div class="stat-number">300+</div>
+                            <div class="stat-label">SQL Instances Managed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">150+</div>
+                            <div class="stat-label">Servers Monitored</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">25-30%</div>
+                            <div class="stat-label">Incident Reduction</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">24×7</div>
+                            <div class="stat-label">Production Support</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Navigation -->
+                <nav class="button-nav" id="certs-nav">
+                    <a href="index.html" class="btn" id="certs-back-home">
+                        <i class="fas fa-home"></i> Back to Home
+                    </a>
+                    <a href="projects.html" class="btn" id="certs-view-projects">
+                        <i class="fas fa-folder-open"></i> View Projects
+                    </a>
+                    <a href="Vani_Yerranagu_Profile.pdf" class="btn" download id="certs-download-pdf">
+                        <i class="fas fa-file-pdf"></i> Download Profile (PDF)
+                    </a>
+                    <a href="Vani_Yerranagu_Database administrator_ .docx" class="btn" download
+                        id="certs-download-docx">
+                        <i class="fas fa-file-word"></i> Download Resume (Word)
+                    </a>
+                </nav>
+            </main>
+
+            <footer class="footer">
+                <p>&copy; Vani Yerranagu. All Rights Reserved.</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Scroll Animations JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
